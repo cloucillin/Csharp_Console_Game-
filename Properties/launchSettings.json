@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "C#核心项目——贪吃蛇": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
